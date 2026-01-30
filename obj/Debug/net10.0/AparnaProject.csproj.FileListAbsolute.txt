@@ -1,0 +1,14 @@
+C:\Users\merug\AparnaProject\bin\Debug\net10.0\AparnaProject.exe
+C:\Users\merug\AparnaProject\bin\Debug\net10.0\AparnaProject.deps.json
+C:\Users\merug\AparnaProject\bin\Debug\net10.0\AparnaProject.runtimeconfig.json
+C:\Users\merug\AparnaProject\bin\Debug\net10.0\AparnaProject.dll
+C:\Users\merug\AparnaProject\bin\Debug\net10.0\AparnaProject.pdb
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.AssemblyInfoInputs.cache
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.AssemblyInfo.cs
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.csproj.CoreCompileInputs.cache
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.dll
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\refint\AparnaProject.dll
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.pdb
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\AparnaProject.genruntimeconfig.cache
+C:\Users\merug\AparnaProject\obj\Debug\net10.0\ref\AparnaProject.dll
